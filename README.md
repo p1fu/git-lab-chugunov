@@ -1,1 +1,2 @@
-# git-lab-chugunov
+# *git-lab-chugunov*
+## Чугунов Егор Алексеевич, ФМ-14-26
